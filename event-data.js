@@ -6,88 +6,20 @@
 // link.type: "details" shows More info. "tickets" shows Buy tickets.
 window.BB_EVENTS = [
   {
-    "id": "mahjong-dec-1",
-    "title": "DSM Pop Up Mahjong",
-    "date": "2026-12-01",
-    "start": "09:30",
-    "end": "11:30",
-    "location": "Urbandale",
-    "description": "Join DSM Pop Up for a morning of mahjong at the café.",
-    "image": {
-      "src": "https://www.chopsueyclub.com/cdn/shop/articles/mahjong-origin_1200x.jpg",
-      "alt": ""
-    },
-    "link": {
-      "type": "details",
-      "url": ""
-    }
-  },
-  {
-    "id": "Shared Journey Women's Circle-DEC",
-    "title": "Shared Journey Women's Circle",
-    "date": "2026-12-03",
-    "start": "18:00",
-    "end": "19:30",
-    "location": "Urbandale",
-    "description": "Hosted by Oxana Hammes; honest conversations about food, body, and healing.",
-    "image": {
-      "src": "/assets/Shared-Journey_r.png",
-      "alt": ""
-    },
-    "link": {
-      "type": "details",
-      "url": "https://www.oxanahammes.com"
-    }
-  },
-  {
-    "id": "beaded-plant-craft",
-    "title": "Beaded Plant Craft with Susie Tunes",
-    "date": "2026-12-05",
-    "start": "13:00",
-    "end": "15:00",
-    "location": "Urbandale",
-    "description": "No green thumb? No problem! Join crafter Susan Eastland to make beautiful beaded plants to spruce up your living space. All materials will be included and each participant will leave with their own completed plant. Choose from a variety of different beads, flowers, bugs, and other charms to build your own dream plant. We'll have examples for you to get inspiration from. Grab a friend or come join the group to make new ones, it's sure to be a relaxing and fun afternoon!",
-    "image": {
-      "src": "https://susietunescraftclub.com/wp-content/uploads/2026/09/img_7295-1.jpg?allow_lossy=1",
-      "alt": ""
-    },
-    "link": {
-      "type": "tickets",
-      "url": "https://www.facebook.com/events/1681016193595876"
-    }
-  },
-  {
-    "id": "gingerbread-mahj-and-mingle",
-    "title": "Gingerbread Mahj & Mingle",
-    "date": "2026-12-06",
-    "start": "12:30",
-    "end": "15:00",
-    "location": "Urbandale",
-    "description": "A holiday mahjong gathering hosted by DSM Pop Up.",
-    "image": {
-      "src": "https://cdn11.bigcommerce.com/s-vm6doh2w4n/images/stencil/500x659/products/8533/20954/uullrua3jmwscmv5wgmj__40140.1728510392.jpg",
-      "alt": ""
-    },
-    "link": {
-      "type": "tickets",
-      "url": "https://linktr.ee/dsmpopupsocialclub"
-    }
-  },
-  {
     "id": "sapling-story-time-dec-9",
     "title": "Sapling Story Time",
     "date": "2026-12-09",
     "start": "10:00",
     "end": "11:00",
     "location": "West Des Moines",
-    "description": "Bring your little ones for stories at the Ashworth shop.",
+    "description": "!!!SPECIAL FOR DECEMBER- Healing Collective is sponsoring story time by buying drinks for the first 5-10 groups of kiddos and parents!  Bring your little ones for stories at the Ashworth shop.",
     "image": {
       "src": "https://www.spectator.co.uk/wp-content/uploads/2023/03/iStock-1087508538.jpg?w=600",
       "alt": ""
     },
     "link": {
       "type": "details",
-      "url": ""
+      "url": "https://www.healingcollectivecounseling.com/"
     }
   },
   {
@@ -114,7 +46,7 @@ window.BB_EVENTS = [
     "start": "10:00",
     "end": "11:00",
     "location": "Urbandale",
-    "description": "Bring your little ones for stories at the Urbandale shop.",
+    "description": "!!!SPECIAL FOR DECEMBER- Healing Collective is sponsoring story time by buying drinks for the first 5-10 groups of kiddos and parents!  Bring your little ones for stories at the Urbandale shop.",
     "image": {
       "src": "https://www.spectator.co.uk/wp-content/uploads/2023/03/iStock-1087508538.jpg?w=600",
       "alt": ""
@@ -159,3 +91,58 @@ window.BB_EVENTS = [
     }
   }
 ];
+//  MAHJONG {
+//     "id": "mahjong-dec-1",
+//     "title": "DSM Pop Up Mahjong",
+//     "date": "2026-12-01",
+//     "start": "09:30",
+//     "end": "11:30",
+//     "location": "Urbandale",
+//     "description": "Join DSM Pop Up for a morning of mahjong at the café.",
+//     "image": {
+//       "src": "https://www.chopsueyclub.com/cdn/shop/articles/mahjong-origin_1200x.jpg",
+//       "alt": ""
+//     },
+//     "link": {
+//       "type": "details",
+//       "url": ""
+//     }
+//   } 
+;
+  //   SHARED JOURNEY{
+  //   "id": "Shared Journey Women's Circle-DEC",
+  //   "title": "Shared Journey Women's Circle",
+  //   "date": "2026-12-03",
+  //   "start": "18:00",
+  //   "end": "19:30",
+  //   "location": "Urbandale",
+  //   "description": "Hosted by Oxana Hammes; honest conversations about food, body, and healing.",
+  //   "image": {
+  //     "src": "/assets/Shared-Journey_r.png",
+  //     "alt": ""
+  //   },
+  //   "link": {
+  //     "type": "details",
+  //     "url": "https://www.oxanahammes.com"
+  //   }
+  // },
+  ;
+  //  BEADED PLANT CRAFT {
+  //   "id": "beaded-plant-craft",
+  //   "title": "Beaded Plant Craft with Susie Tunes",
+  //   "date": "2026-12-05",
+  //   "start": "13:00",
+  //   "end": "15:00",
+  //   "location": "Urbandale",
+  //   "description": "No green thumb? No problem! Join crafter Susan Eastland to make beautiful beaded plants to spruce up your living space. All materials will be included and each participant will leave with their own completed plant. Choose from a variety of different beads, flowers, bugs, and other charms to build your own dream plant. We'll have examples for you to get inspiration from. Grab a friend or come join the group to make new ones, it's sure to be a relaxing and fun afternoon!",
+  //   "image": {
+  //     "src": "https://susietunescraftclub.com/wp-content/uploads/2026/09/img_7295-1.jpg?allow_lossy=1",
+  //     "alt": ""
+  //   },
+  //   "link": {
+  //     "type": "tickets",
+  //     "url": "https://www.facebook.com/events/1681016193595876"
+  //   }
+  // }
+  ;
+
