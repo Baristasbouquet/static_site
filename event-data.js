@@ -23,6 +23,23 @@ window.BB_EVENTS = [
     }
   },
   {
+    "id": "Renae-z-book-singing-12-12",
+    "title": "Local Author Book Signing",
+    "date": "2026-12-12",
+    "start": "12:00",
+    "end": "14:00",
+    "location": "West Des Moines",
+    "description": "Renae Zanella is celebrating the launch of her new book Something Good Can Come Out Of This.  Come chat with the author and grab a signed copy!",
+    "image": {
+      "src": "https://i0.wp.com/renae-zanella.com/wp-content/uploads/2026/10/FINAL-kindle-cpover-10-5-2026.jpg",
+      "alt": ""
+    },
+    "link": {
+      "type": "details",
+      "url": "https://renae-zanella.com/something-good-can-come-out-of-this/"
+    }
+  },
+  {
     "id": "matcha-and-movement",
     "title": "Matcha & Movement",
     "date": "2026-12-12",
@@ -37,6 +54,23 @@ window.BB_EVENTS = [
     "link": {
       "type": "tickets",
       "url": "https://square.link/u/wRg2nkz1"
+    }
+  },
+    {
+    "id": "Renae-z-book-singing-12-13",
+    "title": "Local Author Book Signing",
+    "date": "2026-12-13",
+    "start": "11:00",
+    "end": "13:00",
+    "location": "Urbandale",
+    "description": "Renae Zanella is celebrating the launch of her new book Something Good Can Come Out Of This.  Come chat with the author and grab a signed copy!",
+    "image": {
+      "src": "https://i0.wp.com/renae-zanella.com/wp-content/uploads/2026/10/FINAL-kindle-cpover-10-5-2026.jpg",
+      "alt": ""
+    },
+    "link": {
+      "type": "details",
+      "url": "https://renae-zanella.com/something-good-can-come-out-of-this/"
     }
   },
   {
@@ -109,40 +143,40 @@ window.BB_EVENTS = [
 //     }
 //   } 
 ;
-  //   SHARED JOURNEY{
-  //   "id": "Shared Journey Women's Circle-DEC",
-  //   "title": "Shared Journey Women's Circle",
-  //   "date": "2026-12-03",
-  //   "start": "18:00",
-  //   "end": "19:30",
-  //   "location": "Urbandale",
-  //   "description": "Hosted by Oxana Hammes; honest conversations about food, body, and healing.",
-  //   "image": {
-  //     "src": "/assets/Shared-Journey_r.png",
-  //     "alt": ""
-  //   },
-  //   "link": {
-  //     "type": "details",
-  //     "url": "https://www.oxanahammes.com"
-  //   }
-  // },
-  ;
-  //  BEADED PLANT CRAFT {
-  //   "id": "beaded-plant-craft",
-  //   "title": "Beaded Plant Craft with Susie Tunes",
-  //   "date": "2026-12-05",
-  //   "start": "13:00",
-  //   "end": "15:00",
-  //   "location": "Urbandale",
-  //   "description": "No green thumb? No problem! Join crafter Susan Eastland to make beautiful beaded plants to spruce up your living space. All materials will be included and each participant will leave with their own completed plant. Choose from a variety of different beads, flowers, bugs, and other charms to build your own dream plant. We'll have examples for you to get inspiration from. Grab a friend or come join the group to make new ones, it's sure to be a relaxing and fun afternoon!",
-  //   "image": {
-  //     "src": "https://susietunescraftclub.com/wp-content/uploads/2026/09/img_7295-1.jpg?allow_lossy=1",
-  //     "alt": ""
-  //   },
-  //   "link": {
-  //     "type": "tickets",
-  //     "url": "https://www.facebook.com/events/1681016193595876"
-  //   }
-  // }
-  ;
+//   SHARED JOURNEY{
+//   "id": "Shared Journey Women's Circle-DEC",
+//   "title": "Shared Journey Women's Circle",
+//   "date": "2026-12-03",
+//   "start": "18:00",
+//   "end": "19:30",
+//   "location": "Urbandale",
+//   "description": "Hosted by Oxana Hammes; honest conversations about food, body, and healing.",
+//   "image": {
+//     "src": "/assets/Shared-Journey_r.png",
+//     "alt": ""
+//   },
+//   "link": {
+//     "type": "details",
+//     "url": "https://www.oxanahammes.com"
+//   }
+// },
+;
+//  BEADED PLANT CRAFT {
+//   "id": "beaded-plant-craft",
+//   "title": "Beaded Plant Craft with Susie Tunes",
+//   "date": "2026-12-05",
+//   "start": "13:00",
+//   "end": "15:00",
+//   "location": "Urbandale",
+//   "description": "No green thumb? No problem! Join crafter Susan Eastland to make beautiful beaded plants to spruce up your living space. All materials will be included and each participant will leave with their own completed plant. Choose from a variety of different beads, flowers, bugs, and other charms to build your own dream plant. We'll have examples for you to get inspiration from. Grab a friend or come join the group to make new ones, it's sure to be a relaxing and fun afternoon!",
+//   "image": {
+//     "src": "https://susietunescraftclub.com/wp-content/uploads/2026/09/img_7295-1.jpg?allow_lossy=1",
+//     "alt": ""
+//   },
+//   "link": {
+//     "type": "tickets",
+//     "url": "https://www.facebook.com/events/1681016193595876"
+//   }
+// }
+;
 
