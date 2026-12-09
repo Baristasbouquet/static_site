@@ -149,29 +149,29 @@ window.BB_MENU = {
         ],
         "seasonal": [
           [
-            "Our Pumpkin Era",
+            "Fireside Chat latte",
             "6.50",
-            "Our homemade PSL; hot or iced"
+            "Brown sugar, rosemary, and vanilla; hot or iced"
           ],
           [
-            "Missing Waffle Latte",
+            "Frosted Orange",
             "6.50",
-            "Sage-infused brown butter and maple syrup; hot. Contains dairy."
+            "White Chocolate, Orange; hot or iced. Contains dairy."
           ],
           [
-            "Banana Cream Pie",
+            "Butterscotch Latte",
             "6.50",
-            "Caramelized banana, brown sugar & spice; whip cream/graham cracker garnish; hot or iced"
+            "Homemade Butterscotch in a latte; hot or iced.  Contains butter (not scotch)"
           ],
           [
-            "Peel Good Matcha",
+            "Candy Cane Latte",
             "6.50",
-            "Caramelized banana, brown sugar & spice; hot or iced"
+            "Merry latte!  Peppermint, served with a candy cane; hot or iced"
           ],
           [
-            "Pumpkin and Chill",
+            "Merry Mocha",
             "6.50",
-            "Cold brew with pumpkin cold foam; iced"
+            "Chocolate and peppermint, served with a candy cane; iced"
           ]
         ]
       }
@@ -339,29 +339,29 @@ window.BB_MENU = {
         ],
         "seasonal": [
           [
-            "Our Pumpkin Era",
+            "Fireside Chat latte",
             "6.50",
-            "Our homemade PSL; hot or iced"
+            "Brown sugar, rosemary, and vanilla; hot or iced"
           ],
           [
-            "Missing Waffle Latte",
+            "Frosted Orange",
             "6.50",
-            "Sage-infused brown butter and maple syrup; hot. Contains dairy."
+            "White Chocolate, Orange; hot or iced. Contains dairy."
           ],
           [
-            "Banana Cream Pie",
+            "Butterscotch Latte",
             "6.50",
-            "Caramelized banana, brown sugar & spice; whip cream/graham cracker garnish; hot or iced"
+            "Homemade Butterscotch in a latte; hot or iced.  Contains butter (not scotch)"
           ],
           [
-            "Peel Good Matcha",
+            "Candy Cane Latte",
             "6.50",
-            "Caramelized banana, brown sugar & spice; hot or iced"
+            "Merry latte!  Peppermint, served with a candy cane; hot or iced"
           ],
           [
-            "Pumpkin and Chill",
+            "Merry Mocha",
             "6.50",
-            "Cold brew with pumpkin cold foam; iced"
+            "Chocolate and peppermint, served with a candy cane; iced"
           ]
         ]
       }
