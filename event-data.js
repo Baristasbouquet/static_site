@@ -6,74 +6,6 @@
 // link.type: "details" shows More info. "tickets" shows Buy tickets.
 window.BB_EVENTS = [
   {
-    "id": "sapling-story-time-dec-9",
-    "title": "Sapling Story Time",
-    "date": "2026-12-09",
-    "start": "10:00",
-    "end": "11:00",
-    "location": "West Des Moines",
-    "description": "!!!SPECIAL FOR DECEMBER- Healing Collective is sponsoring story time by buying drinks for the first 5-10 groups of kiddos and parents!  Bring your little ones for stories at the Ashworth shop.",
-    "image": {
-      "src": "https://www.spectator.co.uk/wp-content/uploads/2023/03/iStock-1087508538.jpg?w=600",
-      "alt": ""
-    },
-    "link": {
-      "type": "details",
-      "url": "https://www.healingcollectivecounseling.com/"
-    }
-  },
-  {
-    "id": "Renae-z-book-singing-12-12",
-    "title": "Local Author Book Signing",
-    "date": "2026-12-12",
-    "start": "12:00",
-    "end": "14:00",
-    "location": "West Des Moines",
-    "description": "Renae Zanella is celebrating the launch of her new book Something Good Can Come Out Of This.  Come chat with the author and grab a signed copy!",
-    "image": {
-      "src": "https://i0.wp.com/renae-zanella.com/wp-content/uploads/2026/10/FINAL-kindle-cpover-10-5-2026.jpg",
-      "alt": ""
-    },
-    "link": {
-      "type": "details",
-      "url": "https://renae-zanella.com/something-good-can-come-out-of-this/"
-    }
-  },
-  {
-    "id": "matcha-and-movement",
-    "title": "Matcha & Movement",
-    "date": "2026-12-12",
-    "start": "15:00",
-    "end": "16:00",
-    "location": "Urbandale",
-    "description": "Join us for a Pilates and matcha gathering hosted by Jetset Pilates.",
-    "image": {
-      "src": "https://assets.classbento.co.uk/images/class/beach-pilates-class-bournemouth-portrait-big.jpg",
-      "alt": "pilates class"
-    },
-    "link": {
-      "type": "tickets",
-      "url": "https://square.link/u/wRg2nkz1"
-    }
-  },
-    {
-    "id": "Renae-z-book-singing-12-13",
-    "title": "Local Author Book Signing",
-    "date": "2026-12-13",
-    "start": "11:00",
-    "end": "13:00",
-    "location": "Urbandale",
-    "description": "Renae Zanella is celebrating the launch of her new book Something Good Can Come Out Of This.  Come chat with the author and grab a signed copy!",
-    "image": {
-      "src": "https://i0.wp.com/renae-zanella.com/wp-content/uploads/2026/10/FINAL-kindle-cpover-10-5-2026.jpg",
-      "alt": ""
-    },
-    "link": {
-      "type": "details",
-      "url": "https://renae-zanella.com/something-good-can-come-out-of-this/"
-    }
-  },
-  {
     "id": "sapling-story-time-dec-17",
     "title": "Sapling Story Time",
     "date": "2026-12-17",
@@ -122,6 +54,23 @@ window.BB_EVENTS = [
     "link": {
       "type": "tickets",
       "url": "https://linktr.ee/dsmpopupsocialclub"
+    }
+  },
+    {
+    "id": "award-yourself-craft-12-31",
+    "title": "Craft pop-up",
+    "date": "2026-12-31",
+    "start": "10:00",
+    "end": "13:00",
+    "location": "Urbandale",
+    "description": "Award Yourself: A New Year's Eve Craft Pop-up!  Join Art Room DSM to create your own felt award ribbon badge. Celebrate a victory from this year like ('Showed Up') or ('Imposter Syndrome Survivor') or manifest something for 2027 like ('Slow Life Era') or ('Little Ms. Protects Her Peace'). Coffee, crafts, and community? I can't think of a better way to kick off the NYE celebrations!!!",
+    "image": {
+      "src": "https://pub-0e043198909d4539b0541bf3284752b3.r2.dev/calendar-events/7508ed9a530f4e8ea0d143a80078b9c7.webp",
+      "alt": "event flyer"
+    },
+    "link": {
+      "type": "tickets",
+      "url": "https://www.artroomdsm.com/events/19-award-yourself-a-new-year-s-eve-craft-pop-up"
     }
   }
 ];
@@ -179,4 +128,23 @@ window.BB_EVENTS = [
 //   }
 // }
 ;
+// SAPLING STORY TIME
+  // {
+  //   "id": "sapling-story-time-dec-9",
+  //   "title": "Sapling Story Time",
+  //   "date": "2026-12-09",
+  //   "start": "10:00",
+  //   "end": "11:00",
+  //   "location": "West Des Moines",
+  //   "description": "!!!SPECIAL FOR DECEMBER- Healing Collective is sponsoring story time by buying drinks for the first 5-10 groups of kiddos and parents!  Bring your little ones for stories at the Ashworth shop.",
+  //   "image": {
+  //     "src": "https://www.spectator.co.uk/wp-content/uploads/2023/03/iStock-1087508538.jpg?w=600",
+  //     "alt": ""
+  //   },
+  //   "link": {
+  //     "type": "details",
+  //     "url": "https://www.healingcollectivecounseling.com/"
+  //   }
+  // }
+  ;
 
